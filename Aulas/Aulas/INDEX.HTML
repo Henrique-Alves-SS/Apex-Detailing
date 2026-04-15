@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Detailing</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+   <link rel="stylesheet" href="styles.css">
+   <script>
+  document.getElementById('btnEnviar').addEventListener('click', function () {
+    document.getElementById('msgSucesso').classList.remove('d-none');
+    this.disabled = true;
+    this.textContent = 'Mensagem enviada!';
+  });
+</script>
+
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar fixed-top navbar-expand-lg navbar-dark shadow-sm" style="background-color: #010b17 !important; padding: 1.5rem 0;" data-bs-theme="dark">
+  <div class="container">
+    <a href="#" class="navbar-brand fs-3 fw-bold">
+      <i class="bi bi-car-front-fill me-2"></i>Apex Detailing 
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarnav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarnav">
+      <ul class="navbar-nav ms-auto gap-2">
+        <li class="nav-item">
+          <a class="nav-link" href="#precos" style="font-size: 1.3rem;">Preços</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#depoimentos" style="font-size: 1.3rem;">Depoimentos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contato" style="font-size: 1.3rem;">Fale Conosco</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section id="sobre" class="py-5">
+  <div class="container text-align-center text-lg-start">
+    <div class="row align-items-center gy-4">
+      <div class="col-lg-6 text-center text-lg-start">
+        <h1 class="display-3 fw-bold mb-4 fade-up delay-1" style="font-size: 4rem; color: #ffffff; line-height: 1.15;">Lave seu Carro conosco</h1>
+        <p class="mb-5 text-white" style="font-size: 1.25rem; line-height: 1.8; opacity: 0.9;">Lavagem profissional e rápida para o seu veículo, com produtos de alta qualidade e equipe especializada. Escolha seu plano agora e deixe seu carro brilhando!</p>
+        <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start gap-3">
+          <a href="#precos" class="btn btn-outline-light btn-lg px-4 py-3">Ver Planos</a>
+          <a href="#contato" class="btn btn-outline-light btn-lg px-4 py-3">Fale Conosco</a>
+        </div>
+      </div>
+      <div class="col-lg-6"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FUNCIONALIDADES -->
+<section id="funcionalidades" class="py-5" style="background-color: #032347 !important;">
+  <div class="container py-4">
+    <div class="text-center mb-5 pb-2">
+      <h2 class="text-white fade-up delay-1" style="font-size: 3rem; font-weight: 700;">Por que assinar os Nossos Planos?</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 p-4 p-lg-5 shadow-sm">
+          <h4 class="mb-3"><i class="bi bi-puzzle-fill me-2 text-primary"></i>Fácil integração</h4>
+          <p class="text-muted mb-0" style="line-height: 1.75;">Sistema plug and play — assine, agende e seu carro fica pronto sem complicação.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-4 p-lg-5 shadow-sm">
+          <h4 class="mb-3"><i class="bi bi-clock-fill me-2 text-primary"></i>Economia de tempo</h4>
+          <p class="text-muted mb-0" style="line-height: 1.75;">Sem filas, sem espera. Agende pelo app e busque seu carro já lavado.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-4 p-lg-5 shadow-sm">
+          <h4 class="mb-3"><i class="bi bi-tag-fill me-2 text-primary"></i>Preço fixo mensal</h4>
+          <p class="text-muted mb-0" style="line-height: 1.75;">Pague um valor fixo e lave quantas vezes quiser. Sem surpresas na fatura.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-4 p-lg-5 shadow-sm">
+          <h4 class="mb-3"><i class="bi bi-star-fill me-2 text-primary"></i>Cuidado premium</h4>
+          <p class="text-muted mb-0" style="line-height: 1.75;">Produtos de alta qualidade que protegem a pintura e conservam seu carro por mais tempo.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-4 p-lg-5 shadow-sm">
+          <h4 class="mb-3"><i class="bi bi-hand-thumbs-up-fill me-2 text-primary"></i>Atendimento prioritário</h4>
+          <p class="text-muted mb-0" style="line-height: 1.75;">Assinantes têm acesso preferencial às vagas e suporte dedicado via app ou WhatsApp.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-4 p-lg-5 shadow-sm">
+          <h4 class="mb-3"><i class="bi bi-geo-alt-fill me-2 text-primary"></i>Lave onde estiver</h4>
+          <p class="text-muted mb-0" style="line-height: 1.75;">Use seu plano em qualquer uma das nossas unidades. Ideal para quem tem rotina variada.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PREÇOS -->
+<section id="precos" class="py-5">
+  <div class="container py-4">
+    <div class="text-center mb-5 pb-2">
+      <h2 class="text-white fade-up delay-1 mb-3" style="font-size: 2.5rem; font-weight: 700; letter-spacing: 0.05em;">Nossos Planos:</h2>
+      <p class="text-white" style="font-size: 1.25rem;">Escolha o plano perfeito para suas necessidades e mantenha seu veículo impecável.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <div class="card h-100 p-4 p-lg-5 shadow-sm">
+          <h4 class="mb-2">Plano Basic</h4>
+          <p class="text-muted mb-3">O plano Basic mantém seu carro sempre apresentável.</p>
+          <h5 class="text-primary fw-bold mb-4" style="font-size: 1.5rem;">R$ 129/mês</h5>
+          <ul class="list-unstyled mb-4">
+            <li class="mb-3"><i class="bi bi-check-circle text-success me-2"></i>Lavagem técnica detalhada</li>
+            <li class="mb-3"><i class="bi bi-check-circle text-success me-2"></i>Aspiração interna completa</li>
+            <li class="mb-3"><i class="bi bi-check-circle text-success me-2"></i>2 lavagens por mês</li>
+            <li class="mb-3"><i class="bi bi-check-circle text-success me-2"></i>24 vagas mensais</li>
+          </ul>
+          <a href="#contato" class="btn btn-outline-primary w-100 py-3 plan-link mt-auto" data-plan="Plano Basic">Escolher Plano</a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="card h-100 p-4 p-lg-5 shadow-sm border-primary">
+          <div class="badge bg-primary mb-3">Mais Popular</div>
+          <h4 class="mb-2">Plano Plus</h4>
+          <p class="text-muted mb-3">O plano Plus oferece mais benefícios e serviços.</p>
+          <h5 class="text-primary fw-bold mb-4" style="font-size: 1.5rem;">R$ 249/mês</h5>
+          <ul class="list-unstyled mb-4">
+            <li class="mb-3"><i class="bi bi-check-circle text-success me-2"></i>Aplicação de cera/proteção</li>
+            <li class="mb-3"><i class="bi bi-check-circle text-success me-2"></i>Higienização leve interna</li>
+            <li class="mb-3"><i class="bi bi-check-circle text-success me-2"></i>Limpeza profunda de rodas</li>
+            <li class="mb-3"><i class="bi bi-check-circle text-success me-2"></i>4 lavagens por mês</li>
+            <li class="mb-3"><i class="bi bi-check-circle text-success me-2"></i>19 vagas mensais</li>
+          </ul>
+          <a href="#contato" class="btn btn-primary w-100 py-3 plan-link mt-auto" data-plan="Plano Plus">Escolher Plano</a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="card h-100 p-4 p-lg-5 shadow-sm">
+          <h4 class="mb-2">Plano Premium</h4>
+          <p class="text-muted mb-3">O plano Premium oferece o melhor em serviços.</p>
+          <h5 class="text-primary fw-bold mb-4" style="font-size: 1.5rem;">R$ 499/mês</h5>
+          <ul class="list-unstyled mb-4">
+            <li class="mb-3"><i class="bi bi-check-circle text-success me-2"></i>Vitrificação de longa duração</li>
+            <li class="mb-3"><i class="bi bi-check-circle text-success me-2"></i>Higienização interna completa</li>
+            <li class="mb-3"><i class="bi bi-check-circle text-success me-2"></i>Tratamento de couro/plásticos</li>
+            <li class="mb-3"><i class="bi bi-check-circle text-success me-2"></i>8 lavagens por mês</li>
+            <li class="mb-3"><i class="bi bi-check-circle text-success me-2"></i>9 vagas mensais</li>
+          </ul>
+          <a href="#contato" class="btn btn-outline-primary w-100 py-3 plan-link mt-auto" data-plan="Plano Premium">Escolher Plano</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section id="depoimentos" class="py-5 " style="background-color: #032347 !important;">
+  <div class="container py-4">
+    <div class="text-center mb-5 pb-2">
+      <h2 class="text-white fade-up delay-1 mb-0" style="font-size: 2.5rem; font-weight: 700; letter-spacing: 0.05em;">Depoimentos de Nossos Clientes:</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 p-4 p-lg-5 shadow-sm text-center">
+          <img class="img-avatar mx-auto mb-4" src="https://cdn.pixabay.com/photo/2018/04/05/09/32/portrait-3292287_1280.jpg" alt="Luisa">
+          <h5 class="mb-3">Luisa</h5>
+          <p class="text-muted mb-0" style="line-height: 1.8;">"Adorei o serviço! Meu carro ficou impecável e brilhando. A equipe é muito profissional e atenciosa. Com certeza vou voltar!"</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 p-4 p-lg-5 shadow-sm text-center">
+          <img class="img-avatar mx-auto mb-4" src="https://cdn.pixabay.com/photo/2019/08/09/13/52/depression-4395124_1280.jpg" alt="Tadeu">
+          <h5 class="mb-3">Tadeu</h5>
+          <p class="text-muted mb-0" style="line-height: 1.8;">"Serviço excelente! Agendei rápido e fácil pelo site. O carro saiu impecável, com aquele brilho de carro novo. Recomendo!"</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 p-4 p-lg-5 shadow-sm text-center">
+          <img class="img-avatar mx-auto mb-4" src="https://cdn.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1280.jpg" alt="Cleber">
+          <h5 class="mb-3">Cleber</h5>
+          <p class="text-muted mb-0" style="line-height: 1.8;">"Excelente experiência! A equipe é atenciosa e o resultado superou minhas expectativas. Meu carro ficou novo em folha. Muito satisfeito, recomendo a todos!"</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULÁRIO DE CONTATO -->
+<section id="contato" class="py-5">
+  <div class="container py-4">
+    <div class="row justify-content-center">
+      <div class="col-lg-7 col-md-10">
+        <div class="text-center mb-5">
+          <h2 class="text-white fade-up delay-1 mb-3">Entre em Contato</h2>
+          <p class="text-white-50" style="font-size: 1.05rem;">Estamos aqui para te atender da melhor forma possível.</p>
+        </div>
+        <div class="contact-card">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <label class="form-label text-dark">Nome completo</label>
+              <input type="text" class="form-control form-control-lg" placeholder="Seu nome" />
+            </div>
+            <div class="col-md-6">
+              <label class="form-label text-dark">Telefone / WhatsApp</label>
+              <input type="tel" class="form-control form-control-lg" placeholder="(00) 00000-0000" />
+            </div>
+            <div class="col-12">
+              <label class="form-label text-dark">E-mail</label>
+              <input type="email" class="form-control form-control-lg" placeholder="seuemail@exemplo.com" />
+            </div>
+            <div class="col-12">
+              <label class="form-label text-dark">Plano de interesse</label>
+              <select class="form-select form-select-lg">
+                <option value="">Selecione um plano...</option>
+                <option>Plano Basic – R$ 129/mês</option>
+                <option>Plano Plus – R$ 249/mês</option>
+                <option>Plano Premium – R$ 499/mês</option>
+                <option>Apenas uma dúvida</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label class="form-label text-dark">Mensagem</label>
+              <textarea class="form-control form-control-lg" rows="5" placeholder="Como podemos te ajudar?"></textarea>
+            </div>
+              <div class="col-12 mt-2">
+  <button id="btnEnviar" class="btn btn-primary w-100 py-3" style="border-radius:8px; font-size:1.05rem; font-weight: 500;">
+    Enviar Mensagem
+  </button>
+  <div id="msgSucesso" class="alert alert-success mt-3 d-none" role="alert">
+     Mensagem enviada com sucesso! Entraremos em contato em breve.
+  </div>
+</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-light py-5 mt-5" style="background-color: #010b17 !important;">
+  <div class="container">
+    <div class="row mb-3">
+      <div class="col-md-6">
+        <p class="mb-0">&copy; 2026 Apex Detailing. Todos os direitos reservados.</p>
+      </div>
+      <div class="col-md-6 text-md-end mt-3 mt-md-0">
+        <a href="#" class="text-light text-decoration-none me-4">Política de Privacidade</a>
+        <a href="#" class="text-light text-decoration-none">Termos de Uso</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+</body>
+</html>

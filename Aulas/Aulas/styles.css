@@ -1,0 +1,84 @@
+.img-avatar {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    body {
+      scroll-behavior: smooth;
+      background-color: #011123 !important;
+    }
+    .card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    }
+    .contact-card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 15px 40px rgba(5, 3, 94, 0.1);
+    }
+
+    #sobre {
+      min-height: calc(100vh - 70px);
+      display: flex;
+      align-items: center;
+      margin-top: -70px;
+      padding-top: 70px;
+      position: relative;
+      background-color: #032347;
+    }
+
+    #sobre::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('https://cdn.pixabay.com/photo/2015/01/19/13/51/car-604019_1280.jpg') center/cover;
+      opacity: 0.4;
+      z-index: 0;
+    }
+
+    #sobre .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    
+    .card h4 i {
+      font-size: 1.3rem;
+    }
+
+    
+    .badge.bg-primary {
+      font-size: 0.75rem;
+      padding: 6px 12px;
+      letter-spacing: 0.03em;
+    }
+
+   
+    .card .text-muted {
+      line-height: 1.75;
+    }
+
+    
+    .form-label {
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+
+    section h2 {
+      letter-spacing: -0.01em;
+    }
+
+    
+    .nav-link {
+      padding: 0.5rem 1rem !important;
+    }
+
+    
+  .list-unstyled li {
+    padding: 4px 0;
+  }
